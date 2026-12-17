@@ -1,6 +1,6 @@
 # Tomato Timer
 
-A tiny floating tomato-shaped Pomodoro timer for macOS, with an animated dial and mechanical alarm.
+A tiny floating Pomodoro timer for macOS, with an animated dial and mechanical alarm.
 
 ![Tomato Timer](preview.png)
 
